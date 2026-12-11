@@ -138,3 +138,7 @@ nav button:active{background:#e6ebdc}nav button svg{width:40px;height:40px;strok
 @media(prefers-reduced-motion:reduce){#game.reel-danger #meterBox,#game.reel-danger #cast,#game.reel-danger #status{animation:none!important}}
 
 .object-art{display:inline-grid;place-items:center;height:66px;width:100%;font-size:43px;line-height:1;filter:drop-shadow(0 4px 3px #42645625)}.reward-art .object-art{height:122px;font-size:88px;position:relative;z-index:1}
+
+.gear-intro{background:#e3eee1;border-radius:16px;padding:14px;display:grid;gap:6px;color:#365d4e}.gear-intro small{line-height:1.45}#rodName{cursor:pointer;text-decoration:underline;text-underline-offset:3px}.shop-product small{line-height:1.4}#modalBody>h3{font-size:15px;color:#365d4e;margin:20px 0 8px}
+
+
