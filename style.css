@@ -136,3 +136,5 @@ nav button:active{background:#e6ebdc}nav button svg{width:40px;height:40px;strok
 @keyframes reelButtonDanger{from{box-shadow:inset 0 0 0 4px #ffe0d2,0 5px 0 #a83d35}to{box-shadow:inset 0 0 0 4px #ffb3a0,0 5px 0 #a83d35,0 0 22px #ed4848aa}}
 @keyframes reelDangerStatus{from{opacity:1}to{opacity:.76}}
 @media(prefers-reduced-motion:reduce){#game.reel-danger #meterBox,#game.reel-danger #cast,#game.reel-danger #status{animation:none!important}}
+
+.object-art{display:inline-grid;place-items:center;height:66px;width:100%;font-size:43px;line-height:1;filter:drop-shadow(0 4px 3px #42645625)}.reward-art .object-art{height:122px;font-size:88px;position:relative;z-index:1}
