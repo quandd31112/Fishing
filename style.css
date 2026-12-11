@@ -9,3 +9,10 @@
 
 /* V1.3: live vector fishing environment, no raster background in fishing */
 #pondScene{position:absolute;inset:0;z-index:-1;display:none;pointer-events:none;overflow:hidden}#pondScene svg{width:100%;height:100%;display:block}#game[data-screen=fishing] #scene{background-image:none!important;background:transparent}#game[data-screen=fishing] #pondScene{display:block}#pondScene .clouds{animation:cloudDrift 22s ease-in-out infinite alternate}#pondScene .water-lines{animation:waterDrift 5s ease-in-out infinite alternate}#pondScene .swimmer{animation:swimAcross 17s linear infinite}#pondScene .second{animation-delay:-8s;animation-duration:23s}#lilies{animation:lilyFloat 4s ease-in-out infinite alternate} @keyframes cloudDrift{to{transform:translateX(60px)}}@keyframes waterDrift{to{transform:translateX(14px);opacity:.2}}@keyframes swimAcross{from{transform:translateX(-350px)}to{transform:translateX(350px)}}@keyframes lilyFloat{to{transform:translateY(3px)}}
+
+/* Mobile: prevent native long-press selection and image callouts. */
+#game, #game * { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
+#game img { -webkit-user-drag: none; pointer-events: none; }
+#cast, #game canvas { touch-action: none; }
+html, body { overscroll-behavior: none; }
+#game input, #game textarea, #game [contenteditable="true"] { -webkit-user-select: text; user-select: text; }

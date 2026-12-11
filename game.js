@@ -67,3 +67,10 @@ const fx=(()=>{
  if(!reduced){for(let i=0;i<10;i++){let x=(i*97.3+t*(2+i%3))%W,y=H*(.18+(i*13%47)/100)+Math.sin(t+i)*7;ctx.globalAlpha=.15+.19*(1+Math.sin(t*1.4+i));ctx.fillStyle='#fff7b7';ctx.beginPath();ctx.arc(x,y,1+i%2,0,Math.PI*2);ctx.fill()}ctx.globalAlpha=1}}
  return {reset,cast,bite,hook,shift,reel,land,reward,frame};})();
 render();requestAnimationFrame(tick);
+
+// Prevent native mobile long-press menus without disabling scrolling.
+for (const type of ['contextmenu', 'selectstart', 'dragstart', 'copy']) {
+  document.addEventListener(type, event => {
+    if (event.target.closest?.('#game') && !event.target.closest?.('input, textarea, [contenteditable="true"]')) event.preventDefault();
+  });
+}
