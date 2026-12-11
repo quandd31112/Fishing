@@ -16,3 +16,13 @@
 #cast, #game canvas { touch-action: none; }
 html, body { overscroll-behavior: none; }
 #game input, #game textarea, #game [contenteditable="true"] { -webkit-user-select: text; user-select: text; }
+
+/* Personal fishing records */
+.record-hint{font-size:12px;line-height:1.5;opacity:.85;margin:8px 0 12px}
+.fish-record{margin-top:8px;padding:7px 5px;background:#e5efdf;border:1px solid #b9cbb0;border-radius:8px;text-align:left;color:#3b5c43;display:grid;gap:4px;min-width:0}
+.fish-record>small{font-size:9px;letter-spacing:.2px;text-align:center;color:#55734e}
+.fish-record span{display:flex;justify-content:space-between;flex-wrap:wrap;gap:2px;font-size:10px;align-items:baseline}
+.fish-record span b{font-size:12px;white-space:nowrap}
+.record-banner{background:#ffe8a7;color:#79511f;border:1px solid #dcae54;padding:9px;border-radius:10px;font-weight:bold;margin:10px 0;animation:record-pop .45s ease-out both}
+.record-banner small{display:block;font-size:12px;margin-top:3px}.first-record{background:#e5efdf;color:#426348;border-color:#b9cbb0;font-size:13px}
+@keyframes record-pop{0%{transform:scale(.82);opacity:0}65%{transform:scale(1.04)}100%{transform:scale(1);opacity:1}}
